@@ -1,0 +1,26 @@
+# IDE and cache files
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+
+# Course data and generated outputs
+1_数据集/
+3_实验报告论文/
+4_实验结果展示/
+2410450033-张三-图像加密课程论文/
+
+# Large or private media/results
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.docx
+
+# Local model files. Download them manually according to README.md.
+buffalo_l.zip
+inswapper_128.onnx
